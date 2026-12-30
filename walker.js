@@ -1,18 +1,18 @@
 (()=>{if(window.bugito)return;
 // Рисунок и шаг ящерицы: слово в слово из bugito-site/public/lizard.js, менять только там
 function makeGecko(){
-const K='#0a0c0e',Y='#ffd21a',HI='#ffe978',SH='#eda600',DP='#c97f00',CR='#fff4cf',TG='#ff5a4d';
+const K='#0a0c0e',Y='#b79bff',HI='#dccfff',SH='#8260e0',CR='#f6f0ff',PK='#ff9ec4',TG='#ff5a4d';
 const cl=(v,a,b)=>v<a?a:v>b?b:v,lerp=(a,b,t)=>a+(b-a)*t,hyp=Math.hypot,PI=Math.PI,ss=u=>u*u*(3-2*u);
 const ad=(a,b)=>{let d=(a-b)%(2*PI);if(d>PI)d-=2*PI;if(d<-PI)d+=2*PI;return d};
 const TR=92,TAIL=205,D=118,ST=.62,RM=104;              // туловище, хвост, путь за цикл шага, доля опоры, самый крутой поворот
 const PH=[.5,0,0,.5];                                  // лапы: передняя правая, передняя левая, задняя правая, задняя левая
-const HEADW=[[0,15],[10,27],[26,37],[44,44],[60,42],[74,32],[86,21],[94,11]];
-const BODYW=[[0,33],[12,39],[34,43],[56,44],[74,40],[92,29],[104,25],[122,30],[146,31],[172,26],[204,19],[238,12],[268,6.5],[290,3],[297,1]];
+const HEADW=[[0,20],[8,34],[22,45],[40,50],[56,47],[72,38],[86,28],[95,16]];
+const BODYW=[[0,33],[12,39],[34,43],[56,44],[74,40],[92,29],[104,27],[122,34],[146,36],[172,32],[204,24],[238,16],[268,9],[290,4.5],[297,2]];
 const wAt=(T,d)=>{for(let i=1;i<T.length;i++)if(d<=T[i][0]){const a=T[i-1],b=T[i],u=(d-a[0])/(b[0]-a[0]);return lerp(a[1],b[1],ss(u)*.5+u*.5)}return T[T.length-1][1]};
 // пятна: [ряд, вдоль, поперёк, размер, вытянутость]
-const SB=[[8,-.45,5],[10,.35,6],[22,.02,5],[27,-.62,6.5],[31,.6,5.5],[41,-.22,8],[45,.34,5],[54,.68,6],[57,-.6,6],[63,.08,7.5],[75,-.38,5.5],[78,.45,6],[88,.02,5]];
-const SHD=[[8,.38,4.5],[9,-.3,3.6],[24,0,4.6],[33,-.5,3.6],[34,.52,4],[72,.02,2.6]];
-const RING=[[112,9],[137,10],[164,10],[191,9],[217,8],[242,7]];
+const SB=[[4,.3,4.6],[12,-.5,5],[24,.12,5.6],[33,.66,5],[38,-.6,5.4],[48,.1,6.2],[58,-.44,4.8],[62,.6,5.6],[74,.04,5],[82,-.5,4.6],[90,.4,4.4]];
+const SHD=[[6,.34,4.4],[8,-.5,4],[19,-.08,5],[25,.64,4.2],[29,-.68,4]];
+const RING=[[116,13],[143,13],[170,12],[196,11],[221,9],[244,7.5]];
 const g={x:0,y:0,h:0,sc:1,k:0,v:0,dist:0,amp:0,tr:[],feet:[],yaw:0,T:0,
  want:{k:0,v:0,look:null},pose:{crouch:0,mouth:0,lunge:0,shut:0,lick:0,wig:0},to:{crouch:0,mouth:0,lunge:0,shut:0},full:0,gulp:-1,pup:1,gaze:0,blink:0,nb:2};
 g.place=(x,y,h,sc)=>{g.x=x;g.y=y;g.h=h;if(sc)g.sc=sc;g.tr=[];for(let d=0;d<=340;d+=4)g.tr.push([x-Math.cos(h)*d*g.sc,y-Math.sin(h)*d*g.sc]);g.k=g.v=g.amp=0;g.yaw=0;build();g.feet=[0,1,2,3].map(i=>{const o=home(i);return{x:o.x,y:o.y,s:-1}})};
@@ -84,7 +84,7 @@ g.draw=(c,o)=>{
   c.strokeStyle=HI;c.globalAlpha=.75;for(const[a,b,w]of[[4,96,20],[112,236,9]]){c.beginPath();for(let d=a;d<=b;d+=8){const q=at(d);d===a?c.moveTo(q.x-3*s,q.y-5*s):c.lineTo(q.x-3*s,q.y-5*s)}c.lineWidth=w*s;c.stroke()}c.globalAlpha=1;
   c.fillStyle=K;for(const[d,l,r]of SB){const q=at(d),w=bw(d);c.beginPath();c.ellipse(q.x-q.ty*l*w,q.y+q.tx*l*w,r*1.12*s,r*.86*s,Math.atan2(q.ty,q.tx)+l,0,7);c.fill()}
   c.strokeStyle=K;for(const[d,w]of RING){const q=at(d),hw=bw(d),bx=q.tx*5*s,by=q.ty*5*s;c.lineWidth=w*s*.92;c.beginPath();c.moveTo(q.x+q.ty*hw*.82-bx,q.y-q.tx*hw*.82-by);c.quadraticCurveTo(q.x+bx,q.y+by,q.x-q.ty*hw*.82-bx,q.y+q.tx*hw*.82-by);c.stroke()}
-  const e=at(280);c.strokeStyle=CR;c.lineWidth=14*s;c.beginPath();c.moveTo(at(264).x,at(264).y);c.lineTo(e.x,e.y);c.lineTo(at(297).x,at(297).y);c.stroke();
+  const e=at(280);c.strokeStyle=HI;c.lineWidth=7*s;c.beginPath();c.moveTo(at(268).x,at(268).y);c.lineTo(e.x,e.y);c.stroke();
  });
  // голова
  c.save();c.save();c.beginPath();c.moveTo(...H(20,-80));c.lineTo(...H(130,-80));c.lineTo(...H(130,80));c.lineTo(...H(20,80));c.closePath();c.clip();c.strokeStyle=K;c.lineWidth=7*s;c.stroke(head);c.restore();
@@ -92,26 +92,27 @@ g.draw=(c,o)=>{
   // стык с шеей без шва
   
   c.fillStyle=K;for(const[d,l,r]of SHD){const w=wAt(HEADW,d),q=H(d,l*w);c.beginPath();c.ellipse(q[0],q[1],r*1.1*s,r*.85*s,B.ha+l,0,7);c.fill()}
+  c.fillStyle=PK;for(const z of[-1,1]){const q=H(75,z*17);c.beginPath();c.ellipse(q[0],q[1],6.4*s,4.6*s,B.ha,0,7);c.fill()}
   // улыбка по краю морды
-  c.strokeStyle=K;c.lineWidth=2.6*s;for(const z of[-1,1]){c.beginPath();c.moveTo(...H(93,z*3));c.quadraticCurveTo(...H(80,z*23),...H(60,z*36));c.stroke();c.beginPath();c.moveTo(...H(60,z*36));c.lineTo(...H(56,z*33));c.stroke()}
+  c.strokeStyle=K;c.lineWidth=2.6*s;for(const z of[-1,1]){c.beginPath();c.moveTo(...H(93,z*4));c.quadraticCurveTo(...H(85,z*24),...H(68,z*33));c.stroke();c.beginPath();c.moveTo(...H(68,z*33));c.lineTo(...H(63,z*30));c.stroke()}
   if(p.mouth>.05){c.fillStyle='#6b1510';c.strokeStyle=K;c.beginPath();const q=H(89,0);c.ellipse(q[0],q[1],9*p.mouth*s,13*p.mouth*s,B.ha,0,7);c.fill();c.stroke()}
   else{c.fillStyle=K;for(const z of[-1,1]){c.beginPath();c.arc(...H(85,z*5.5),1.8*s,0,7);c.fill()}}
  });c.restore();
  // глаза
  const ga=g.gazeA==null?B.ha:g.gazeA;
- for(const z of[-1,1]){const q=H(55,z*35),r=16.5*s;c.fillStyle=K;c.beginPath();c.arc(q[0],q[1],r+3*s,0,7);c.fill();
+ for(const z of[-1,1]){const q=H(52,z*41),r=19*s;c.fillStyle=K;c.beginPath();c.arc(q[0],q[1],r+3*s,0,7);c.fill();
   c.fillStyle='#fff';c.beginPath();c.arc(q[0],q[1],r,0,7);c.fill();c.save();c.beginPath();c.arc(q[0],q[1],r,0,7);c.clip();
-  const px=q[0]+Math.cos(ga)*3.6*s,py=q[1]+Math.sin(ga)*3.6*s;c.fillStyle=K;c.beginPath();c.ellipse(px,py,r*.76,r*(.3+.36*g.pup),B.ha,0,7);c.fill();
-  c.fillStyle='#fff';c.beginPath();c.arc(px-4.4*s,py-4.8*s,3.6*s,0,7);c.fill();
-  const lk=p.lick>.35&&z===1?1:0,sx=Math.max(sh,lk,.1+p.crouch*.2);                 // веко закрывается от темени к щеке
-  c.fillStyle=Y;c.strokeStyle=K;c.lineWidth=3*s;c.beginPath();const mm=(-1+2*sx)*18.5;
-  c.moveTo(...H(28,z*(35+mm)));c.quadraticCurveTo(...H(55,z*(35+mm+(sx>.6?5:-5))),...H(82,z*(35+mm)));c.lineTo(...H(82,z*4));c.lineTo(...H(28,z*4));c.closePath();c.fill();c.stroke();if(sx>.9){c.strokeStyle=K;c.lineWidth=3.4*s;c.beginPath();c.moveTo(...H(43,z*36));c.quadraticCurveTo(...H(55,z*46),...H(67,z*36));c.stroke()}c.restore()}
+  const px=q[0]+Math.cos(ga)*4*s,py=q[1]+Math.sin(ga)*4*s;c.fillStyle=K;c.beginPath();c.arc(px,py,r*(.82-.1*g.pup),0,7);c.fill();
+  c.fillStyle='#fff';c.beginPath();c.arc(px-5*s,py-5.4*s,4.8*s,0,7);c.fill();c.beginPath();c.arc(px+5.4*s,py+5.6*s,2.1*s,0,7);c.fill();
+  const lk=p.lick>.35&&z===1?1:0,sx=Math.max(sh,lk,p.crouch*.08);                 // веко закрывается от темени к щеке
+  c.fillStyle=Y;c.strokeStyle=K;c.lineWidth=3*s;c.beginPath();const mm=(-1+2*sx)*21.5;if(sx>.03){
+  c.moveTo(...H(24,z*(41+mm)));c.quadraticCurveTo(...H(52,z*(41+mm+(sx>.6?5:-5))),...H(80,z*(41+mm)));c.lineTo(...H(80,z*4));c.lineTo(...H(24,z*4));c.closePath();c.fill();c.stroke()}if(sx>.9){c.strokeStyle=K;c.lineWidth=3.4*s;c.beginPath();c.moveTo(...H(38,z*42));c.quadraticCurveTo(...H(52,z*53),...H(66,z*42));c.stroke()}c.restore()}
  c.restore()};
 // язык рисуется отдельно, он длиннее кадра
 g.tongue=(c,e,sag)=>{const s=g.sc,a=g.snout(),x=a.x-B.hx*8*s,y=a.y-B.hy*8*s,dx=e.x-x,dy=e.y-y,l=hyp(dx,dy)||1,mx=(x+e.x)/2-dy/l*(sag||0),my=(y+e.y)/2+dx/l*(sag||0);c.save();c.lineCap='round';
  for(const[w,r,col]of[[15,12.5,K],[9,9.5,TG]]){c.strokeStyle=c.fillStyle=col;c.lineWidth=w*s;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(mx,my,e.x,e.y);c.stroke();c.beginPath();c.arc(e.x,e.y,r*s,0,7);c.fill()}
  c.fillStyle='#ffb3ab';c.beginPath();c.arc(e.x-3*s,e.y-3.4*s,2.8*s,0,7);c.fill();c.restore()};
-g.eye=z=>({x:B.ax+(B.hx*55-B.hy*z*37)*g.sc,y:B.ay+(B.hy*55+B.hx*z*37)*g.sc});
+g.eye=z=>({x:B.ax+(B.hx*52-B.hy*z*43)*g.sc,y:B.ay+(B.hy*52+B.hx*z*43)*g.sc});
 g.steer=(tx,ty)=>{const a=ad(Math.atan2(ty-g.y,tx-g.x),g.h);if(Math.abs(a)>2.3&&g.k)return Math.sign(g.k)/RM;return cl(a*1.5/110,-1/RM,1/RM)};
 g.ad=ad;return g}
 // Ящерица идёт по странице, а экран едет за ней. Один и тот же файл работает на сервере (показ проверки) и на главной Bugito (демо-сайт).
@@ -139,7 +140,7 @@ function pinned(s){try{for(let e=s.css&&document.querySelector(s.css);e;e=e.pare
 const inView=b=>b&&b.x+b.w>4&&b.x<W()-4&&b.w<W()*1.6;
 /** Точка на краю рамки, ближайшая к морде. */
 const near=(b,p)=>({x:cl(p.x,b.x,b.x+b.w),y:cl(p.y,b.y,b.y+b.h)});
-const wait=s=>new Promise(r=>waits.push([T+s/speed,r]));
+const wait=s=>new Promise(r=>waits.push([T+s,r]));
 const until=(f,max)=>new Promise(r=>waits.push([T+max,r,f]));
 const SPOT=()=>bar&&O.phone?70:95*Z;
 const R0=()=>(bar?22:30)*Z;
@@ -187,11 +188,13 @@ function draw(){
  g.draw(cx);if(e)g.tongue(cx,e,Math.sin(ext*Math.PI)*16*g.sc*side);else if(lick>.02){const y=g.eye(1);g.tongue(cx,{x:s.x+(y.x-s.x)*lick,y:s.y+(y.y-s.y)*lick},-34*g.sc*lick)}
  if(cur){const b=where(cur)||cur.ring,p=7;css(ring,{transform:`translate(${Math.max(3,b.x-p)}px,${b.y-scrollY-p}px)`,width:Math.min(W()-6-Math.max(0,b.x-p),b.w+2*p)+'px',height:Math.min(b.h+2*p,H()*.72)+'px'})}
  if(bug){bug.sc=bug.drag?bug.sc:Math.min(1,bug.sc+.09);const p=bug.drag&&tip?tip:bug,j=bug.drag?0:Math.sin(T*9)*4;css(bugEl,{transform:`translate(${p.x-R0()}px,${p.y-scrollY-R0()}px) rotate(${j}deg) scale(${bug.sc})`})}}
-function frame(now){if(!on)return;raf=requestAnimationFrame(frame);let dt=Math.min(.1,(now-last)/1000);last=now;while(dt>0){step(Math.min(.034,dt)*speed);dt-=.034}draw()}
+function frame(now){if(!on)return;raf=requestAnimationFrame(frame);let dt=Math.min(.1,(now-last)/1000)*speed;last=now;while(dt>0){step(Math.min(.034,dt));dt-=.034}draw()}
 window.bugito={
  start(o){if(g)return;O=o||{};Z=O.zoom||1;bar=!!O.phone||Z>2;speed=O.speed||1;dress();g=makeGecko();sy=scrollY;const sc=O.scale||(O.phone?.36:Math.min(1.1,.4*Z));g.place(-90*sc*2,scrollY+H()*.5,0,sc);on=true;last=performance.now();raf=requestAnimationFrame(frame);life()},
  add(l){for(const s of l)if(!list.some(x=>x.id===s.id))list.push({...s})},
  pause(v){if(!g)return;if(v&&on){on=false;cancelAnimationFrame(raf)}else if(!v&&!on){on=true;last=performance.now();raf=requestAnimationFrame(frame)}},
+ /** Во сколько раз быстрее идёт её время: шаг, паузы и подписи вместе. */
+ speed(v){speed=v||1},
  /** Новых находок не будет: досмотреть те, что есть, и закончить. */
  finish(){O.ending=true},
  async end(ms){O.ending=true;const t=performance.now();while(!dead&&performance.now()-t<ms)await new Promise(r=>setTimeout(r,120))},
