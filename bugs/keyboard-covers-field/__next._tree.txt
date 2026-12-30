@@ -1,4 +1,4 @@
 :HL["/_next/static/chunks/0ni3vnp2l9eqw.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"oc","k":"bugs/keyboard-covers-field","s":[]},"h":131136,"c":"$Q2"}]]
-0:{"b":"ieZuCVTN4bI3Y66-WsZd5","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"Zs__Cx3S8rwZJ7a7X33yK","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
