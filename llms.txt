@@ -1,8 +1,8 @@
 # Bugito
 
-> Paste a link. The Bugito kraken reads your whole site, finds what is broken and brings back a list with ready text for your AI. Free now.
+> Free AI website testing. Paste a link: Bugito opens your site on a phone and a computer, finds what is broken and writes the text that lets your AI fix it.
 
-- [Bugito: website testing for sites built with AI](https://bugito.app/): Paste a link. The Bugito kraken reads your whole site, finds what is broken and brings back a list with ready text for your AI. Free now.
+- [Test my website: free check for AI built sites, Bugito](https://bugito.app/): Free AI website testing. Paste a link: Bugito opens your site on a phone and a computer, finds what is broken and writes the text that lets your AI fix it.
 - [About Bugito: who makes it and why](https://bugito.app/about/): Bugito is for people who build sites and apps with AI and have nobody to test them. Where it came from and how we check ourselves.
 - [What you may check with Bugito](https://bugito.app/acceptable-use/): Check only what is yours or what the owner allowed. What is forbidden, how ownership is proved and how to complain.
 - [Bugito bot: what it does and how to block it](https://bugito.app/bot/): BugitoBot in your logs? What it is, why it came, how often it knocks, how to close the door and where to complain.
@@ -26,9 +26,14 @@
 - [How to give a bug report to Claude, Cursor or Lovable](https://bugito.app/fix-with-ai/): Copy one text, paste it into your AI and get the bugs repaired. What is inside the text, what to add and how to check the result.
 - [Form testing: does your contact form really send? Bugito](https://bugito.app/form-check/): Look at your contact form with the eyes of a robot: labels, keyboard, autofill, where it sends. Plus a two minute test to do yourself.
 - [iPhone app testing for apps built with AI, Bugito](https://bugito.app/iphone-app-testing/): What Bugito does with an iPhone app, which file it needs, why a link to the App Store is not enough and what you get back.
+- [Website launch checklist for sites built with AI, Bugito](https://bugito.app/launch-checklist/): A short website launch checklist: 24 things to look at before you share the link, in the order of how much they cost you. No sign up, print it if you like.
 - [Who owns Bugito](https://bugito.app/legal/): Who is behind bugito.app, how to reach them, and the law that applies.
-- [Mobile friendly test: see your site on a phone, Bugito](https://bugito.app/mobile-check/): See your page on three phone widths at once and learn what sticks out, what is too small to press and what cannot be read. Free.
+- [Mobile friendly test and responsive checker, free, Bugito](https://bugito.app/mobile-check/): See your page on three phone widths at once and learn what sticks out, what is too small to press and what cannot be read. Free.
+- [Monkey testing: what it is and how to do it, Bugito](https://bugito.app/monkey-testing/): Monkey testing means pressing things at random until something breaks. What it finds, what it misses, how it differs from other testing and how to do it.
 - [Bugito pricing: free now, no card](https://bugito.app/pricing/): Bugito is free now. What is included, what is limited and what will happen when paid plans appear.
 - [Privacy: what Bugito keeps and for how long](https://bugito.app/privacy/): What data Bugito receives, why, on what basis, how long it is kept, who else sees it and how to delete it.
+- [See a real Bugito report before you paste a link](https://bugito.app/sample-report/): A whole report from a real run on our training shop: the score, what to repair first, pictures before and after, a PDF and the text for your AI.
 - [Terms of use, Bugito](https://bugito.app/terms/): What Bugito does, what it does not promise, whose report it is, how long it is kept, when we may stop a check and who can use it.
-- [Website testing for sites built with AI, Bugito](https://bugito.app/website-testing/): How Bugito tests a website: what it opens, what it presses, what you get back, how long it takes and what it never touches.
+- [Vibe coding testing: how to test an app AI built, Bugito](https://bugito.app/vibe-coding-testing/): You built it with AI and cannot read the code. How to test a vibe coded app in half an hour: what to press, what breaks most often and what to ask your AI.
+- [Website testing and audit for sites built with AI, Bugito](https://bugito.app/website-testing/): How Bugito tests a website: what it opens, what it presses, what the audit contains, how long it takes and what it never touches. Free, no sign up.
+- [White screen after publishing? Why your site is blank](https://bugito.app/white-screen/): It worked in the preview and the published site is a white page. Five common causes, how to find yours in two minutes and a ready text for your AI.
