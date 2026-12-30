@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/33rp4qer1hcv_.css","style"]
+:HL["/_next/static/chunks/0yjqcnpzwo9gp.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"oc","k":"bugs/slow-page","s":[]},"h":131136,"c":"$Q2"}]]
-0:{"b":"ilKF8Oer9ZCFH70q-3DAa","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"8709hzcZbr8F-RM_1mTOi","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

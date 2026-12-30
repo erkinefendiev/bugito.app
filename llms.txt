@@ -21,7 +21,7 @@
 - [Slow page: find what your visitor waits for, Bugito](https://bugito.app/bugs/slow-page/): The main thing appears after five seconds and the visitor is gone after three. What makes a page slow, how to check and ready text for your AI.
 - [Text cut off on mobile? Find what sticks out, Bugito](https://bugito.app/bugs/text-off-screen/): On a phone half of the price is behind the edge and the page slides sideways. Why it happens, how to check and ready text for your AI.
 - [Contact Bugito: a question, a bug, an idea](https://bugito.app/contact/): How to write to Bugito: a question, a mistake in the report, an idea, or a request not to come to your site again.
-- [Cookies: Bugito does not set any](https://bugito.app/cookies/): Bugito sets no cookies and has no analytics. What is kept in your browser instead, why and how to remove it.
+- [Cookies: Bugito does not set any](https://bugito.app/cookies/): Bugito sets no cookies. What is kept in your browser instead, why and how to remove it.
 - [Bugito FAQ: what we check, what we keep, what it costs](https://bugito.app/faq/): Short answers: what Bugito checks, how long it takes, whether it is safe for your site, what we keep, for how long and what it costs.
 - [How to give a bug report to Claude, Cursor or Lovable](https://bugito.app/fix-with-ai/): Copy one text, paste it into your AI and get the bugs repaired. What is inside the text, what to add and how to check the result.
 - [Form testing: does your contact form really send? Bugito](https://bugito.app/form-check/): Look at your contact form with the eyes of a robot: labels, keyboard, autofill, where it sends. Plus a two minute test to do yourself.
