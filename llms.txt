@@ -1,0 +1,34 @@
+# Bugito
+
+> Paste a link. The Bugito lizard walks through your site, finds what is broken and brings back a list with ready text for your AI. Free now.
+
+- [Bugito: website testing for sites built with AI](https://bugito.app/): Paste a link. The Bugito lizard walks through your site, finds what is broken and brings back a list with ready text for your AI. Free now.
+- [About Bugito: who makes it and why](https://bugito.app/about/): Bugito is for people who build sites and apps with AI and have nobody to test them. Where it came from and how we check ourselves.
+- [What you may check with Bugito](https://bugito.app/acceptable-use/): Check only what is yours or what the owner allowed. What is forbidden, how ownership is proved and how to complain.
+- [Bugito bot: what it does and how to block it](https://bugito.app/bot/): BugitoBot in your logs? What it is, why it came, how often it knocks, how to close the door and where to complain.
+- [Free broken link checker for your whole site, Bugito](https://bugito.app/broken-link-checker/): Paste a link to your site and see every broken link: where it stands, where it leads and what the server answered. Free, no email.
+- [12 bugs your users meet first and how to fix them, Bugito](https://bugito.app/bugs/): Dead button, double order, silent form, endless loading and eight more. What each one looks like, how to check and text for your AI.
+- [App keeps crashing? Find the screen and the line, Bugito](https://bugito.app/bugs/app-crash/): One tap and the app is gone. Why apps close by themselves, how to find the exact place and ready text for your AI to repair it.
+- [Broken links on your site: find and fix them, Bugito](https://bugito.app/bugs/broken-link/): A person presses More and gets page not found. Where broken links come from, how to find all of them and ready text for your AI to repair them.
+- [Dark mode text not visible? Black on black, Bugito](https://bugito.app/bugs/dark-mode-unreadable/): In dark mode the background turns black and the letters stay black. Why it happens, how to check in ten seconds and ready text for your AI.
+- [Button not working on your site? Find and fix it, Bugito](https://bugito.app/bugs/dead-button/): The button is there, it looks fine and nothing happens. Why it dies, how to check it in a minute and ready text for your AI to repair it.
+- [Double form submission: stop duplicate orders, Bugito](https://bugito.app/bugs/double-order/): A quick second tap sends the same order again. Why forms submit twice, how to check yours in a minute and ready text for your AI to stop it.
+- [Infinite loading screen: why it spins forever, Bugito](https://bugito.app/bugs/endless-loading/): The ring keeps turning and nothing comes. Why a page loads forever, how to catch it in a minute and ready text for your AI to repair it.
+- [Keyboard covers the input field on iPhone, Bugito](https://bugito.app/bugs/keyboard-covers-field/): The keyboard slides up and the field or the button is behind it. Why it happens in iPhone apps, how to check and ready text for your AI.
+- [Images not loading on your website? Bugito finds them](https://bugito.app/bugs/missing-image/): Instead of the product there is an empty frame. Why pictures vanish after publishing, how to check and ready text for your AI to bring them back.
+- [No internet: what your site shows offline, Bugito](https://bugito.app/bugs/no-internet/): The connection drops for ten seconds and the text is gone. What a good page does offline, how to check yours and ready text for your AI.
+- [Contact form not working? The silent form, Bugito](https://bugito.app/bugs/silent-form/): The person presses Send and the screen says nothing. Why forms stay silent, how to check yours in a minute and ready text for your AI.
+- [Slow page: find what your visitor waits for, Bugito](https://bugito.app/bugs/slow-page/): The main thing appears after five seconds and the visitor is gone after three. What makes a page slow, how to check and ready text for your AI.
+- [Text cut off on mobile? Find what sticks out, Bugito](https://bugito.app/bugs/text-off-screen/): On a phone half of the price is behind the edge and the page slides sideways. Why it happens, how to check and ready text for your AI.
+- [Contact Bugito: a question, a bug, an idea](https://bugito.app/contact/): How to write to Bugito: a question, a mistake in the report, an idea, or a request not to come to your site again.
+- [Cookies: Bugito does not set any](https://bugito.app/cookies/): Bugito sets no cookies and has no analytics. What is kept in your browser instead, why and how to remove it.
+- [Bugito FAQ: what we check, what we keep, what it costs](https://bugito.app/faq/): Short answers: what Bugito checks, how long it takes, whether it is safe for your site, what we keep, for how long and what it costs.
+- [How to give a bug report to Claude, Cursor or Lovable](https://bugito.app/fix-with-ai/): Copy one text, paste it into your AI and get the bugs repaired. What is inside the text, what to add and how to check the result.
+- [Form testing: does your contact form really send? Bugito](https://bugito.app/form-check/): Look at your contact form with the eyes of a robot: labels, keyboard, autofill, where it sends. Plus a two minute test to do yourself.
+- [iPhone app testing for apps built with AI, Bugito](https://bugito.app/iphone-app-testing/): What Bugito does with an iPhone app, which file it needs, why a link to the App Store is not enough and what you get back.
+- [Who owns Bugito](https://bugito.app/legal/): Who is behind bugito.app, how to reach them, and the law that applies.
+- [Mobile friendly test: see your site on a phone, Bugito](https://bugito.app/mobile-check/): See your page on three phone widths at once and learn what sticks out, what is too small to press and what cannot be read. Free.
+- [Bugito pricing: free now, no card](https://bugito.app/pricing/): Bugito is free now. What is included, what is limited and what will happen when paid plans appear.
+- [Privacy: what Bugito keeps and for how long](https://bugito.app/privacy/): What data Bugito receives, why, on what basis, how long it is kept, who else sees it and how to delete it.
+- [Terms of use, Bugito](https://bugito.app/terms/): What Bugito does, what it does not promise, whose report it is, how long it is kept, when we may stop a check and who can use it.
+- [Website testing for sites built with AI, Bugito](https://bugito.app/website-testing/): How Bugito tests a website: what it opens, what it presses, what you get back, how long it takes and what it never touches.
