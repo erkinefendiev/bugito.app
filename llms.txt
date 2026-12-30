@@ -1,8 +1,8 @@
 # Bugito
 
-> Paste a link. The Bugito lizard walks through your site, finds what is broken and brings back a list with ready text for your AI. Free now.
+> Paste a link. The Bugito kraken reads your whole site, finds what is broken and brings back a list with ready text for your AI. Free now.
 
-- [Bugito: website testing for sites built with AI](https://bugito.app/): Paste a link. The Bugito lizard walks through your site, finds what is broken and brings back a list with ready text for your AI. Free now.
+- [Bugito: website testing for sites built with AI](https://bugito.app/): Paste a link. The Bugito kraken reads your whole site, finds what is broken and brings back a list with ready text for your AI. Free now.
 - [About Bugito: who makes it and why](https://bugito.app/about/): Bugito is for people who build sites and apps with AI and have nobody to test them. Where it came from and how we check ourselves.
 - [What you may check with Bugito](https://bugito.app/acceptable-use/): Check only what is yours or what the owner allowed. What is forbidden, how ownership is proved and how to complain.
 - [Bugito bot: what it does and how to block it](https://bugito.app/bot/): BugitoBot in your logs? What it is, why it came, how often it knocks, how to close the door and where to complain.
