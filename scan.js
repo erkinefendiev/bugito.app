@@ -45,7 +45,15 @@ const calm=(s,a,b)=>wait(cl((s||'').length*.05,a,b));
 function place(b){const m=12*Z,top=m+66*Z,h=card.offsetHeight,v=b.y-scrollY;if(bar){const low=v+b.h/2>H()*.5;Object.assign(card.style,{left:m+'px',right:m+'px',width:'auto',top:low?top+'px':'auto',bottom:low?'auto':m+'px'});return}
  const w=card.offsetWidth,g=54*Z,r=b.x+b.w+g,l=b.x-w-g,side=r+w<W()-m?1:l>m?-1:0,x=side>0?r:side<0?l:cl(b.x+b.w/2-w/2,m,W()-w-m);let y=side?v+b.h/2-h/2:v+b.h+g*.8;if(!side&&y+h>H()-m)y=v-h-g*.8;Object.assign(card.style,{left:x+'px',right:'auto',width:'',bottom:'auto',top:cl(y,top,Math.max(top,H()-h-m))+'px'})}
 // ---------- the story ----------
-async function read(from,to,s){phase('scan');study();beam.y=from;cam=()=>beam.y-H()*.62;camK=5;tw(.35,u=>beam.a=u);await tw(s,u=>{beam.y=lerp(from,to,u);tell();for(const q of list)if(!marks.has(q.id)&&!seen.has(q)){const b=where(q);if(good(b)&&b.y+Math.min(b.h,90)<beam.y)marks.set(q.id,T)}},u=>u);await tw(.35,u=>beam.a=1-u)}
+/** One pass from top to bottom, no second one. The beam stops at every finding right where it stands and then goes on. */
+const until=f=>new Promise(r=>{const w={t:1e15,r,f:()=>{if(f())w.t=0}};waits.push(w)}),line=b=>b.y+Math.min(b.h,90)*.6;
+async function pass(){
+ study();beam.y=0;const len=()=>DH(),v=()=>len()/cl(len()/(H()*1.05),2.6,6.5),go=()=>{phase('scan');cam=()=>beam.y-H()*.62;camK=5;tw(.3,u=>beam.a=u)};
+ for(go();!dead;){let t=T,hit=null;await until(()=>{beam.y=Math.min(len(),beam.y+v()*(T-t));t=T;tell();for(const q of list)if(!marks.has(q.id)&&!seen.has(q)){const b=where(q);if(good(b)&&line(b)<=beam.y)marks.set(q.id,T)}hit=next();if(hit&&line(where(hit))>beam.y)hit=null;return hit||beam.y>=len()});
+  if(!hit)break;const at=beam.y;tw(.25,u=>beam.a=1-u);
+  for(let s=hit;s&&!dead;s=next(),s=s&&line(where(s))<=at+30*Z?s:null){seen.add(s);await meet(s)}
+  await tw(.35,u=>lock.a=1-u);if(at>=len()-2)break;beam.y=at;go()}
+ await tw(.35,u=>beam.a=beam.a>.01?1-u:0)}
 function next(){let best=null,c=1e12;for(const s of list){if(seen.has(s))continue;const b=where(s);if(!good(b))continue;const k=b.y+(s.idea?18:0)+b.x*.02;if(k<c){c=k;best=s}}return best}
 async function meet(s){
  const w=O.words,c=s.idea?COL.idea:COL.bug,aim=()=>{const b=where(s);return b?crop(b):lock.b};let b=aim();cur=s;O.say?.({t:'stop',id:s.id,title:s.title});
@@ -64,11 +72,10 @@ const phase=k=>O.say?.({t:'step',step:k});
 /** How many things on the page the beam has really passed */
 let read_=0;const tell=()=>{const n=els.filter(e=>e.y+e.h<beam.y).length;if(n>read_){read_=n;O.say?.({t:'read',n})}};
 async function life(){
- sy=scrollY;await wait(.35);const page=()=>DH();await read(0,page(),cl(page()/(H()*1.05),2.6,5.2));
+ sy=scrollY;await wait(.35);if(!O.again)await pass();
+ // The beam has read the page once. What comes later is looked at in its place, the beam does not start again
  while(!dead){const s=next();if(s){seen.add(s);await meet(s);continue}
-  if(lock.a>.5)await tw(.45,u=>lock.a=1-u);if(O.ending)break;
-  // nothing yet: keeps reading, up and down, until the next finding comes
-  const y=beam.y>page()/2?0:page();if(page()<H()*1.2)await read(0,page(),2.6);else await read(beam.y,y,cl(page()/(H()*.8),2.6,6));await wait(.3)}
+  if(lock.a>.5)await tw(.45,u=>lock.a=1-u);if(O.ending)break;phase('look');await wait(.3)}
  O.say?.({t:'end'});dead=true}
 // ---------- picture ----------
 function step(dt){T+=dt;for(let i=0;i<waits.length;i++){const w=waits[i];if(T>=w.t){waits.splice(i--,1);w.r()}else w.f?.()}
