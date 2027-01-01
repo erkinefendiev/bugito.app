@@ -32,7 +32,7 @@
 - [Bugito MCP for Claude Code and Cursor, free](https://bugito.app/mcp/): Connect Bugito to Claude Code or Cursor with one line. Your AI builds, Bugito checks, your AI repairs, Bugito checks again. Free now.
 - [Mobile friendly test and responsive checker, free, Bugito](https://bugito.app/mobile-check/): See your page on three phone widths at once and learn what sticks out, what is too small to press and what cannot be read. Free.
 - [Monkey testing: what it is and how to do it, Bugito](https://bugito.app/monkey-testing/): Monkey testing means pressing things at random until something breaks. What it finds, what it misses, how it differs from other testing and how to do it.
-- [Bugito pricing: websites free, 500 tokens for apps](https://bugito.app/pricing/): Websites are free, 10 checks a day, no account. A quick app check takes 100 tokens, a full one 500, and 500 are a gift.
+- [Bugito pricing: websites start free, 500 tokens for apps](https://bugito.app/pricing/): Quick checks of websites are free, 10 checks a day, no account. A quick app check takes 100 tokens, a full one 500, and 500 are a gift.
 - [Privacy: what Bugito keeps and for how long](https://bugito.app/privacy/): What data Bugito receives, why, on what basis, how long it is kept, who else sees it and how to delete it.
 - [See a real Bugito report before you paste a link](https://bugito.app/sample-report/): A whole report from a real run on our training shop: the score, what to repair first, pictures before and after, a PDF and the text for your AI.
 - [Terms of use, Bugito](https://bugito.app/terms/): What Bugito does, what it does not promise, whose report it is, how long it is kept, when we may stop a check and who can use it.
