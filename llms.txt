@@ -21,7 +21,7 @@
 - [Slow page: find what your visitor waits for, Bugito](https://bugito.app/bugs/slow-page/): The main thing appears after five seconds and the visitor is gone after three. What makes a page slow, how to check and ready text for your AI.
 - [Text cut off on mobile? Find what sticks out, Bugito](https://bugito.app/bugs/text-off-screen/): On a phone half of the price is behind the edge and the page slides sideways. Why it happens, how to check and ready text for your AI.
 - [Contact Bugito: a question, a bug, an idea](https://bugito.app/contact/): How to write to Bugito: a question, a mistake in the report, an idea, or a request not to come to your site again.
-- [Cookies: Bugito does not set any](https://bugito.app/cookies/): Bugito sets no cookies. What is kept in your browser instead, why and how to remove it.
+- [Cookies: Bugito sets one, to keep you signed in](https://bugito.app/cookies/): One cookie that keeps you signed in and one that lives ten minutes while you come in. What else is kept in your browser and how to remove it.
 - [Bugito FAQ: what we check, what we keep, what it costs](https://bugito.app/faq/): Short answers: what Bugito checks, how long it takes, whether it is safe for your site, what we keep, for how long and what it costs.
 - [How to give a bug report to Claude, Cursor or Lovable](https://bugito.app/fix-with-ai/): Copy one text, paste it into your AI and get the bugs repaired. What is inside the text, what to add and how to check the result.
 - [Form testing: does your contact form really send? Bugito](https://bugito.app/form-check/): Look at your contact form with the eyes of a robot: labels, keyboard, autofill, where it sends. Plus a two minute test to do yourself.
@@ -32,7 +32,7 @@
 - [Bugito MCP for Claude Code and Cursor, free](https://bugito.app/mcp/): Connect Bugito to Claude Code or Cursor with one line. Your AI builds, Bugito checks, your AI repairs, Bugito checks again. Free now.
 - [Mobile friendly test and responsive checker, free, Bugito](https://bugito.app/mobile-check/): See your page on three phone widths at once and learn what sticks out, what is too small to press and what cannot be read. Free.
 - [Monkey testing: what it is and how to do it, Bugito](https://bugito.app/monkey-testing/): Monkey testing means pressing things at random until something breaks. What it finds, what it misses, how it differs from other testing and how to do it.
-- [Bugito pricing: free now, no card](https://bugito.app/pricing/): Bugito is free now. What is included, what is limited and what will happen when paid plans appear.
+- [Bugito pricing: websites free, 500 tokens for apps](https://bugito.app/pricing/): Websites are free, 10 checks a day, no account. A quick app check takes 100 tokens, a full one 500, and 500 are a gift.
 - [Privacy: what Bugito keeps and for how long](https://bugito.app/privacy/): What data Bugito receives, why, on what basis, how long it is kept, who else sees it and how to delete it.
 - [See a real Bugito report before you paste a link](https://bugito.app/sample-report/): A whole report from a real run on our training shop: the score, what to repair first, pictures before and after, a PDF and the text for your AI.
 - [Terms of use, Bugito](https://bugito.app/terms/): What Bugito does, what it does not promise, whose report it is, how long it is kept, when we may stop a check and who can use it.
