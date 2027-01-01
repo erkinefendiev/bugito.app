@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/3le2xdrj3__-_.css","style"]
+:HL["/_next/static/chunks/3_c9mizhnl100.css","style"]
 :HL["/scenes/dark-mode-unreadable-bad.webp","image"]
 :HL["/scenes/dark-mode-unreadable-good.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"oc","k":"bugs/dark-mode-unreadable","s":[]},"h":131136,"c":"$Q2"}]]
-0:{"b":"mcvTSq9yEpmciw_tsnCfg","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"o6i9h7hTqpw5-rIRCCG0_","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
