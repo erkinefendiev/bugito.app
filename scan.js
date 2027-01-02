@@ -1,6 +1,6 @@
 // Bugito at work. Nobody walks here: the program reads the page with a beam, marks what is odd, looks closer, thinks aloud, repairs and goes on.
 // One file for the training shop (a live page) and for the pictures of a client's page. Source: scripts/scan-body.js, build: node scripts/scan.mjs
-// bugito.start({ phone, zoom, words, say }) · bugito.add([{ id, css, box, title, text, why, how, bad, idea, fix }]) · bugito.finish()
+// bugito.start({ phone, wide, zoom, words, say }) · bugito.add([{ id, css, box, title, text, why, how, bad, idea, fix }]) · bugito.finish()
 (()=>{if(window.bugito)return;
 const cl=(v,a,b)=>v<a?a:v>b?b:v,lerp=(a,b,t)=>a+(b-a)*t,PI=Math.PI,io=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2,out=u=>1-Math.pow(1-u,4),back=u=>u<=0?0:1+2.2*Math.pow(u-1,3)+1.2*Math.pow(u-1,2);
 const COL={scan:'#ffd400',bug:'#ff5a4d',idea:'#b79bff',ok:'#3ddc84'},MONO='ui-monospace,SFMono-Regular,Menlo,Consolas,monospace';
@@ -13,7 +13,7 @@ const CSS=`:host{all:initial}*{box-sizing:border-box}.all{position:fixed;inset:0
 .chip{font-weight:800;font-size:.86em;line-height:1;padding:.5em .8em;border-radius:2em;background:var(--c);color:#0a0c0e;transform-origin:100% 50%}
 h4{font-size:1.22em;line-height:1.2;font-weight:800;margin:0;letter-spacing:-.01em}.g{overflow:hidden}.l{position:relative;padding-left:1.15em;margin:0;padding-top:.5em;color:#e3e5e8}.l:before{content:"";position:absolute;left:.1em;top:1em;width:.42em;height:.42em;border-radius:50%;background:#7d838b;opacity:var(--o,0)}
 .l i{font-style:normal;color:transparent}.l b b,.l b em{font-style:normal;font-weight:800}.l b{font-weight:400}.fx{padding-top:.8em}.fix{margin:0;border-radius:.7em;background:color-mix(in srgb,var(--c) 16%,transparent);padding:.62em .8em;color:#fff}.fix b{color:var(--c);font-weight:800;margin-right:.4em}`;
-let O={},host,root,A,veil,band,cv,cx,card,ui={},on=false,raf=0,last=0,T=0,dpr=1,Z=1,sy=0,dead=false,speed=1,bar=false,waits=[],cam=null,camK=2.4,els=[];
+let O={},host,root,A,veil,band,cv,cx,card,ui={},on=false,raf=0,last=0,T=0,dpr=1,Z=1,sy=0,dead=false,speed=1,bar=false,flat=false,waits=[],cam=null,camK=2.4,els=[];
 const beam={y:0,a:0},lock={a:0,b:null,c:COL.bug,x:0,m:1,sweep:-1,cut:0},list=[],seen=new Set(),marks=new Map();let cur=null;
 const W=()=>document.documentElement.clientWidth||innerWidth,H=()=>innerHeight,DH=()=>document.documentElement.scrollHeight,maxY=()=>Math.max(0,DH()-H());
 const mk=(t,c,p,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;p.appendChild(e);return e};
@@ -42,7 +42,8 @@ function put(p,s){p.textContent='';const parts=(s||'').split(/<<<|>>>/),all=[];p
 const open=(g,s=.3)=>{const h=g.firstChild.offsetHeight+(g.firstChild.tagName==='P'?0:0);return tw(s,u=>{g.style.height=u>=1?'auto':h*u+'px'},out)},shut=g=>{g.style.height='0px'};
 /** Time to read the words calmly, about 20 letters a second */
 const calm=(s,a,b)=>wait(cl((s||'').length*.05,a,b));
-function place(b){const m=12*Z,top=m+66*Z,h=card.offsetHeight,v=b.y-scrollY;if(bar){const low=v+b.h/2>H()*.5;Object.assign(card.style,{left:m+'px',right:m+'px',width:'auto',top:low?top+'px':'auto',bottom:low?'auto':m+'px'});return}
+/** Card across the whole window: on a phone, and for a computer page shown on a phone (wide), where a card beside the place would be cut off. */
+function place(b){const m=12*Z,top=m+(flat?0:66*Z),h=card.offsetHeight,v=b.y-scrollY;if(bar){const low=v+b.h/2>H()*.5;Object.assign(card.style,{left:m+'px',right:m+'px',width:'auto',top:low?top+'px':'auto',bottom:low?'auto':m+'px'});return}
  const w=card.offsetWidth,g=54*Z,r=b.x+b.w+g,l=b.x-w-g,side=r+w<W()-m?1:l>m?-1:0,x=side>0?r:side<0?l:cl(b.x+b.w/2-w/2,m,W()-w-m);let y=side?v+b.h/2-h/2:v+b.h+g*.8;if(!side&&y+h>H()-m)y=v-h-g*.8;Object.assign(card.style,{left:x+'px',right:'auto',width:'',bottom:'auto',top:cl(y,top,Math.max(top,H()-h-m))+'px'})}
 // ---------- the story ----------
 /** One pass from top to bottom, no second one. The beam stops at every finding right where it stands and then goes on. */
@@ -105,7 +106,7 @@ function draw(){
 function frame(now){if(!on)return;raf=requestAnimationFrame(frame);let dt=Math.min(.1,(now-last)/1000)*speed;last=now;while(dt>0){step(Math.min(.034,dt));dt-=.034}draw()}
 const WORDS={done:'repaired',bug:'bug',idea:'idea',fixed:'repaired:',repair:'repair:',advice:'try this:'};
 window.bugito={
- start(o){if(host)return;O=o||{};O.words={...WORDS,...O.words};Z=O.zoom||1;bar=!!O.phone;speed=O.speed||1;dress();on=true;last=performance.now();raf=requestAnimationFrame(frame);life()},
+ start(o){if(host)return;O=o||{};O.words={...WORDS,...O.words};Z=O.zoom||1;bar=!!(O.phone||O.wide);flat=!!O.wide;speed=O.speed||1;dress();on=true;last=performance.now();raf=requestAnimationFrame(frame);life()},
  add(l){for(const s of l)if(!list.some(x=>x.id===s.id))list.push({...s})},
  pause(v){if(!host||dead)return;if(v&&on){on=false;cancelAnimationFrame(raf)}else if(!v&&!on){on=true;last=performance.now();raf=requestAnimationFrame(frame)}},
  speed(v){speed=v||1},finish(){O.ending=true},
